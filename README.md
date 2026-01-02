@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Arsh Khan<br><br>🚀 Aspiring Full-Stack MERN Developer | AI & SaaS Enthusiast | Problem Solver<br><br>I’m a passionate developer focused on building scalable web applications, AI-powered platforms, and real-world projects that solve meaningful problems. I enjoy learning deeply, building practically, and improving one percent every day.
+👋 Hi, I’m Sayyad Mohd Imdad<br><br>🚀 Aspiring Full-Stack MERN Developer | AI & SaaS Enthusiast | Problem Solver<br><br>I’m a passionate developer focused on building scalable web applications, AI-powered platforms, and real-world projects that solve meaningful problems. I enjoy learning deeply, building practically, and improving one percent every day.
 
 
 ## 🌐 Socials:
